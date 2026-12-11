@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenCareConsentRecord",
+  "type": "object",
+  "required": [
+    "record_id",
+    "clinical_discipline",
+    "practitioner_ref",
+    "tools_declared",
+    "no_autonomous_diagnosis",
+    "manual_alternative_available",
+    "revocable_anytime",
+    "status",
+    "updated_at"
+  ],
+  "properties": {
+    "record_id": { "type": "string" },
+    "clinical_discipline": {
+      "type": "string",
+      "enum": [
+        "psychology",
+        "nursing",
+        "physiotherapy",
+        "medicine",
+        "occupational_therapy",
+        "speech_therapy",
+        "general_healthcare"
+      ]
+    },
+    "practitioner_ref": { "type": "string" },
+    "medium": {
+      "type": "string",
+      "enum": ["paper", "digital", "hybrid"],
+      "default": "hybrid"
+    },
+    "tools_declared": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role", "approved"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string" },
+          "data_note": { "type": "string" },
+          "approved": { "type": "boolean" }
+        }
+      }
+    },
+    "no_autonomous_diagnosis": { "type": "boolean", "const": true },
+    "manual_alternative_available": { "type": "boolean", "const": true },
+    "revocable_anytime": { "type": "boolean", "const": true },
+    "load_prudence_note": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["ACTIVE", "PAUSED", "REVOKED"]
+    },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}

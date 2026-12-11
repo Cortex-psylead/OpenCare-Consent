@@ -1,0 +1,20 @@
+{
+  "record_id": "occ-enf-001",
+  "clinical_discipline": "nursing",
+  "practitioner_ref": "REG-ENF-EJEMPLO",
+  "medium": "hybrid",
+  "tools_declared": [
+    {
+      "name": "Bitácora de seguimiento de signos y adherencia",
+      "role": "Registro estructurado de seguimiento asistencial",
+      "data_note": "Acceso restringido al equipo asistencial autorizado",
+      "approved": true
+    }
+  ],
+  "no_autonomous_diagnosis": true,
+  "manual_alternative_available": true,
+  "revocable_anytime": true,
+  "load_prudence_note": "No solicitar cambios de autorización durante dolor agudo o malestar intenso.",
+  "status": "ACTIVE",
+  "updated_at": "2026-12-11T12:20:00-05:00"
+}

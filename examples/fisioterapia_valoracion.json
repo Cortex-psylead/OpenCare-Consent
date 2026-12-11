@@ -1,0 +1,20 @@
+{
+  "record_id": "occ-fis-001",
+  "clinical_discipline": "physiotherapy",
+  "practitioner_ref": "REG-FIS-EJEMPLO",
+  "medium": "paper",
+  "tools_declared": [
+    {
+      "name": "Planilla de registro funcional y movilidad",
+      "role": "Apoyo de seguimiento en rehabilitación física",
+      "data_note": "Archivo físico en carpeta de atención con control de acceso",
+      "approved": true
+    }
+  ],
+  "no_autonomous_diagnosis": true,
+  "manual_alternative_available": true,
+  "revocable_anytime": true,
+  "load_prudence_note": "Priorizar comodidad física y evitar decisiones de registro tras esfuerzo intenso.",
+  "status": "ACTIVE",
+  "updated_at": "2026-12-11T12:20:00-05:00"
+}

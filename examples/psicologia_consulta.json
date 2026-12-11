@@ -1,0 +1,20 @@
+{
+  "record_id": "occ-psi-001",
+  "clinical_discipline": "psychology",
+  "practitioner_ref": "TP-265016",
+  "medium": "hybrid",
+  "tools_declared": [
+    {
+      "name": "Apoyo de organización de notas clínicas",
+      "role": "Síntesis operativa bajo supervisión del psicólogo",
+      "data_note": "Sin uso comercial ni entrenamiento externo de modelos",
+      "approved": true
+    }
+  ],
+  "no_autonomous_diagnosis": true,
+  "manual_alternative_available": true,
+  "revocable_anytime": true,
+  "load_prudence_note": "Respetar pausas o alta carga emocional; revocación libre sin afectar la sesión.",
+  "status": "ACTIVE",
+  "updated_at": "2026-12-11T12:20:00-05:00"
+}

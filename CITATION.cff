@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this specification or its clinical templates, please cite it as below."
+title: "OpenCare-Consent: Modular Clinical Tool Transparency and Revocable Informed Consent"
+version: "0.2.0-pragmatic"
+date-released: "2026-12-11"
+license: "GPL-3.0"
+repository-code: "https://github.com/Cortex-psylead/OpenCare-Consent"
+authors:
+  - given-names: "Jhon Andry"
+    family-names: "Marín Bravo"
+    orcid: "https://orcid.org/0009-0002-2763-5949"
+    affiliation: "Independent Clinical Practice (Cali, Colombia)"
